@@ -1,0 +1,501 @@
+[
+  {
+    "id": "emocoes",
+    "name": "Relógio das Emoções",
+    "role": "Equipe",
+    "period": "D",
+    "anonymous": false,
+    "questions": [
+      {
+        "id": "d8d70940-d5e6-42db-9817-058e01a4351c",
+        "questionText": "Como você está se sentindo hoje?",
+        "section": "",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "",
+        "options": [
+          {
+            "label": "😊 Agradável",
+            "value": 1
+          },
+          {
+            "label": "😄 Muito Agradável",
+            "value": 2
+          },
+          {
+            "label": "😕 Levemente Desagradável",
+            "value": 3
+          },
+          {
+            "label": "😡 Muito Desagradável",
+            "value": 4
+          },
+          {
+            "label": "😐 Neutro",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "id": "ec61872c-a58e-4dcb-b6b0-a0e7ef9d0b22",
+        "questionText": "Neutro: O que descreve melhor esse sentimento?",
+        "section": "",
+        "required": false,
+        "multiple": true,
+        "type": "options",
+        "description": "Exibida quando a Pergunta 1 for Neutro",
+        "options": [
+          {
+            "label": "👍 Contentamento",
+            "value": 1
+          },
+          {
+            "label": "😌 Calma",
+            "value": 2
+          },
+          {
+            "label": "🕊️ Paz",
+            "value": 3
+          },
+          {
+            "label": "😶 Indiferença",
+            "value": 4
+          },
+          {
+            "label": "😮‍💨 Esgotamento",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "id": "785a1180-47d4-4123-8394-b52bdb21742b",
+        "questionText": "Muito Agradável ou Agradável: O que descreve melhor esse sentimento?",
+        "section": "",
+        "required": false,
+        "multiple": true,
+        "type": "options",
+        "description": "Exibida quando a Pergunta 1 for Agradável ou Muito Agradável",
+        "options": [
+          {
+            "label": "😊 Alegria",
+            "value": 1
+          },
+          {
+            "label": "💪 Coragem",
+            "value": 2
+          },
+          {
+            "label": "🙏 Gratidão",
+            "value": 3
+          },
+          {
+            "label": "😌 Confiança",
+            "value": 4
+          },
+          {
+            "label": "😎 Orgulho",
+            "value": 5
+          },
+          {
+            "label": "😮‍💨 Alívio",
+            "value": 6
+          },
+          {
+            "label": "🕊️ Paz",
+            "value": 7
+          },
+          {
+            "label": "😌 Calma",
+            "value": 8
+          },
+          {
+            "label": "💖 Amor",
+            "value": 9
+          }
+        ]
+      },
+      {
+        "id": "fe7396d1-0595-45de-8fc7-7443e54a0144",
+        "questionText": "Levemente Desagradável ou Muito Desagradável: O que descreve melhor esse sentimento?",
+        "section": "",
+        "required": false,
+        "multiple": true,
+        "type": "options",
+        "description": "Exibida quando a Pergunta 1 for Levemente ou Muito Desagradável",
+        "options": [
+          {
+            "label": "😡 Raiva",
+            "value": 1
+          },
+          {
+            "label": "😰 Ansiedade",
+            "value": 2
+          },
+          {
+            "label": "😨 Medo",
+            "value": 3
+          },
+          {
+            "label": "😞 Frustração",
+            "value": 4
+          },
+          {
+            "label": "🥵 Sobrecarga",
+            "value": 5
+          },
+          {
+            "label": "🤯 Estresse",
+            "value": 6
+          },
+          {
+            "label": "😔 Solidão",
+            "value": 7
+          },
+          {
+            "label": "😢 Tristeza",
+            "value": 8
+          }
+        ]
+      },
+      {
+        "id": "f80bd9f4-decc-4d1b-b377-a6ec87c85852",
+        "questionText": "O que está afetando mais você?",
+        "section": "",
+        "required": true,
+        "multiple": true,
+        "type": "options",
+        "description": "",
+        "options": [
+          {
+            "label": "💼 Trabalho",
+            "value": 1
+          },
+          {
+            "label": "💖 Família ou Amigos",
+            "value": 2
+          },
+          {
+            "label": "🧘 Autocuidado",
+            "value": 3
+          },
+          {
+            "label": "📿 Espiritualidade",
+            "value": 4
+          },
+          {
+            "label": "📝 Tarefas Pessoais",
+            "value": 5
+          },
+          {
+            "label": "💰 Financeiro",
+            "value": 6
+          },
+          {
+            "label": "🏥 Saúde",
+            "value": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ninebox",
+    "name": "Avaliação 9-Box",
+    "role": "Lideranca",
+    "period": "M",
+    "anonymous": false,
+    "questions": [
+      {
+        "id": "936a1a04-6c2b-4742-80b3-241cc60c331c",
+        "questionText": "O colaborador cumpre as tarefas dentro dos prazos estipulados?",
+        "section": "Eixo de Desempenho",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Entrega de atividades\n\nSugestão: Utilizar o G-click para ver percentual das atividades entregues.\n\nEscala de referência:\n1. Raramente (0% a 69%)\n2. Ocasionalmente (70% a 84%)\n3. Frequentemente (85% 94%)\n4. Sempre (95% a 100%)",
+        "options": [
+          {
+            "label": "Raramente",
+            "value": 1
+          },
+          {
+            "label": "Ocasionalmente",
+            "value": 2
+          },
+          {
+            "label": "Frequentemente",
+            "value": 3
+          },
+          {
+            "label": "Sempre",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "a4585407-692d-4eca-929f-f2870b06d993",
+        "questionText": "As entregas do colaborador atendem às expectativas de qualidade da empresa?",
+        "section": "Eixo de Desempenho",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Qualidade das entregas\n\nSugestões checar: Feedback dos clientes, erros no processos, multa, etc.",
+        "options": [
+          {
+            "label": "Abaixo do esperado",
+            "value": 1
+          },
+          {
+            "label": "Aceitável",
+            "value": 2
+          },
+          {
+            "label": "Geralmente muito boa",
+            "value": 3
+          },
+          {
+            "label": "Consistentemente excelente",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "1d903c3a-d727-450b-a206-799b2010655a",
+        "questionText": "O colaborador demonstra iniciativa na resolução de problemas e melhoria de processos?",
+        "section": "Eixo de Desempenho",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Proatividade\n\nSugestão: se antecipou e teve iniciativa e resolveu sem ajuda.",
+        "options": [
+          {
+            "label": "Raramente",
+            "value": 1
+          },
+          {
+            "label": "Ocasionalmente",
+            "value": 2
+          },
+          {
+            "label": "Frequentemente",
+            "value": 3
+          },
+          {
+            "label": "Sempre",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "7acc3dc7-2cc6-4511-9faa-263152990d22",
+        "questionText": "O colaborador colabora com outros membros da equipe de forma eficaz?",
+        "section": "Eixo de Desempenho",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Colaboração e Impacto no time\n\nSugestão: Saber lidar com pessoas, trabalhar em grupo.",
+        "options": [
+          {
+            "label": "Raramente",
+            "value": 1
+          },
+          {
+            "label": "Ocasionalmente",
+            "value": 2
+          },
+          {
+            "label": "Frequentemente",
+            "value": 3
+          },
+          {
+            "label": "Sempre",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "710bcc0f-9ca7-4c79-9d5a-7ecc3027a4a8",
+        "questionText": "O colaborador tem o conhecimento técnico necessário para realizar suas funções com eficiência?",
+        "section": "Eixo de Potencial",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Conhecimento técnico\n\nAcuracidade contábil, sabatina, Prova técnica.\n\nEscala de referência:\n1. Necessita melhorias (0,0 a 4,0)\n2. Em desenvolvimento (5,0 a 7,0)\n3. Adequado (7,0 a 9,0)\n4. Alto nível (9,0 a 10,00)",
+        "options": [
+          {
+            "label": "Necessita melhorias",
+            "value": 1
+          },
+          {
+            "label": "Em desenvolvimento",
+            "value": 2
+          },
+          {
+            "label": "Adequado",
+            "value": 3
+          },
+          {
+            "label": "Alto nível",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "2435adb9-10f6-4745-87ff-075c0e0f0013",
+        "questionText": "O colaborador demonstra habilidades de liderança (mesmo em atividades que não sejam formalmente de liderança)?",
+        "section": "Eixo de Potencial",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Potencial de Liderança e Influência\n\nVisão estratégica, comunicação, empatia.",
+        "options": [
+          {
+            "label": "Nunca",
+            "value": 1
+          },
+          {
+            "label": "Raramente",
+            "value": 2
+          },
+          {
+            "label": "Ocasionalmente",
+            "value": 3
+          },
+          {
+            "label": "Consistentemente",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "56b5cffa-1fd8-4a99-a172-c0478ff7f088",
+        "questionText": "O colaborador se adapta bem e enxerga possibilidades positivas a novas demandas mudanças no ambiente de trabalho?",
+        "section": "Eixo de Potencial",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Adaptabilidade e mentalidade positiva",
+        "options": [
+          {
+            "label": "Raramente",
+            "value": 1
+          },
+          {
+            "label": "Ocasionalmente",
+            "value": 2
+          },
+          {
+            "label": "Frequentemente",
+            "value": 3
+          },
+          {
+            "label": "Sempre",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "e36c89e2-ac85-4dca-ab0c-f13280b49229",
+        "questionText": "O colaborador busca ativamente o próprio desenvolvimento e aprendizado?",
+        "section": "Eixo de Potencial",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "Aprendizado e Desenvolvimento\n\nSugestão: Acompanhar PDI, evolução pessoal.",
+        "options": [
+          {
+            "label": "Nunca",
+            "value": 1
+          },
+          {
+            "label": "Ocasionalmente",
+            "value": 2
+          },
+          {
+            "label": "Frequentemente",
+            "value": 3
+          },
+          {
+            "label": "Sempre",
+            "value": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enps",
+    "name": "E-NPS",
+    "role": "Equipe",
+    "period": "M",
+    "anonymous": true,
+    "questions": [
+      {
+        "id": "e357184e-d4d3-48a1-a2c4-92d81d4ad282",
+        "questionText": "Qual é a probabilidade de você nos recomendar a um amigo ou a um familiar para trabalhar?",
+        "section": "Clima Organizacional",
+        "required": true,
+        "multiple": false,
+        "type": "options",
+        "description": "0 = Nada provável | 10 = Extremamente provável",
+        "options": [
+          {
+            "label": "0",
+            "value": 0
+          },
+          {
+            "label": "1",
+            "value": 1
+          },
+          {
+            "label": "2",
+            "value": 2
+          },
+          {
+            "label": "3",
+            "value": 3
+          },
+          {
+            "label": "4",
+            "value": 4
+          },
+          {
+            "label": "5",
+            "value": 5
+          },
+          {
+            "label": "6",
+            "value": 6
+          },
+          {
+            "label": "7",
+            "value": 7
+          },
+          {
+            "label": "8",
+            "value": 8
+          },
+          {
+            "label": "9",
+            "value": 9
+          },
+          {
+            "label": "10",
+            "value": 10
+          }
+        ]
+      },
+      {
+        "id": "0b6f0bca-8d59-4ea9-9ecf-a7f562d3ec3f",
+        "questionText": "Caso queira, fique à vontade para explicar sua nota acima e sugerir melhorias.",
+        "section": "Feedback",
+        "required": true,
+        "multiple": false,
+        "type": "text",
+        "description": "",
+        "options": []
+      }
+    ]
+  }
+]
