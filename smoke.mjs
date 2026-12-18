@@ -10,11 +10,18 @@ try {
     hasTouch: true,
   });
   page.setDefaultTimeout(4500);
+  await page.addInitScript(() => {
+    navigator.setAppBadge = async (count) => { window.badgeCount = count; };
+    navigator.clearAppBadge = async () => { window.badgeCount = 0; };
+  });
+  const expectBadge = (count) =>
+    page.waitForFunction((n) => window.badgeCount === n, count);
   page.on("pageerror", (e) => console.error(e));
   await page.goto(server.resolvedUrls.local[0]);
   const click = async (name) =>
     page.getByRole("button", { name, exact: true }).click();
   await click("Entrar na demonstração");
+  await expectBadge(3);
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));
   await page.getByRole("button", { name: "Fechar aviso" }).first().click();
   await click("Responder agora");
@@ -29,6 +36,7 @@ try {
   await click("Enviar respostas");
   await click("Ver formulários");
   await page.getByText(/2 pendentes/).waitFor();
+  await expectBadge(2);
   await page.getByText("Avaliação 9-Box").click();
   assert.equal(await page.getByRole("radio").count(), 0);
   await page.locator("select").selectOption({ index: 1 });
@@ -59,6 +67,7 @@ try {
   );
   await click("Ajustes");
   await page.getByLabel("Perfil de demonstração").selectOption("team");
+  await expectBadge(1);
   await page.locator("nav").getByText("Formulários").click();
   assert.equal(await page.getByText("Avaliação 9-Box").count(), 0);
   await page.getByText("E-NPS", { exact: true }).click();
@@ -84,6 +93,9 @@ try {
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   );
+  await click("Ajustes");
+  await click("Sair");
+  await expectBadge(0);
   console.log(
     "OK: login, rascunho, envio, PDI, preferências, avisos e recarga offline",
   );

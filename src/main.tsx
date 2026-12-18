@@ -66,6 +66,7 @@ async function show(n: Notice) {
     await reg.showNotification(n.title, {
       body: n.body,
       icon: "/icon-192.png",
+      badge: "/notification-badge.png",
       tag: n.key,
       data: { route: n.route },
     });
@@ -154,6 +155,20 @@ function App() {
   const pending = accessible
     .filter((f) => open(f, now))
     .sort((a, b) => a.end - b.end);
+  const badgeCount = data.session ? pending.length : 0;
+  useEffect(() => {
+    if (!navigator.setAppBadge || !navigator.clearAppBadge) return;
+    const sync = () => {
+      const request = badgeCount
+        ? navigator.setAppBadge(badgeCount)
+        : navigator.clearAppBadge();
+      // A plataforma pode bloquear o contador mesmo expondo a API.
+      void request.catch(() => {});
+    };
+    sync();
+    window.addEventListener("focus", sync);
+    return () => window.removeEventListener("focus", sync);
+  }, [badgeCount, perm]);
   const form = pending.find((f) => route === "responder/" + f.id);
   const install = async () => {
     if (prompt) {
