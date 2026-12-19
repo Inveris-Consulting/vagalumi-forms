@@ -1,3 +1,4 @@
+import { FirefliesBackground } from "./FirefliesBackground";
 import { Answer } from "./Answer";
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
@@ -303,20 +304,11 @@ function App() {
   if (!data.session)
     return (
       <main className="login">
-        <div className="sky">
-          {logo}
-          <div className="orbit">
-            <img src="/icon-192.png" alt="" />
-          </div>
-        </div>
+        <FirefliesBackground />
         <section>
-          <h1>
-            Boas-vindas! <span>✨</span>
-          </h1>
-          <p>
-            Entre para responder aos seus formulários e acompanhar seu
-            desenvolvimento.
-          </p>
+          <img src="/login.png" alt="Vaga Lumi" width="80" height="80" />
+          <h1>Login</h1>
+          <p>Gestão de Times</p>
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -330,7 +322,7 @@ function App() {
             </label>
             {profile}
             <button className="primary">
-              Entrar na demonstração <ArrowRight />
+              Entrar na demonstração
             </button>
           </form>
           <small>Dados fictícios salvos apenas neste dispositivo.</small>

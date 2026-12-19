@@ -121,8 +121,7 @@ strong {
   font-size: 15px;
   font-weight: 660;
 }
-.hero,
-.sky {
+.hero {
   background:
     radial-gradient(circle at 110% -45%, #8656c6 0%, transparent 60%),
     linear-gradient(125deg, #50268b, #311454);
@@ -134,8 +133,7 @@ strong {
   isolation: isolate;
 }
 .hero:before,
-.hero:after,
-.sky:before {
+.hero:after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -392,53 +390,6 @@ input[type="radio"] {
   height: 50px;
   margin-bottom: 12px;
 }
-.login {
-  padding: 0;
-  background: white;
-}
-.sky {
-  height: clamp(215px, 35dvh, 360px);
-  display: grid;
-  place-items: center;
-  border-radius: 0 0 42px 42px;
-}
-.sky .brand {
-  filter: brightness(0) invert(1);
-  width: 160px;
-}
-.sky:before {
-  width: 110%;
-  height: 140%;
-  top: -25%;
-  right: -28%;
-  transform: rotate(-35deg);
-}
-.orbit {
-  border: 1px solid #ffffff55;
-  padding: 10px;
-  border-radius: 50%;
-  background: #ffffff18;
-}
-.orbit img {
-  display: block;
-  width: clamp(80px, 14dvh, 128px);
-  border-radius: 50%;
-}
-.login section {
-  padding: 34px 26px;
-}
-.login form {
-  margin-top: 28px;
-}
-.login label {
-  font-size: 14px;
-  font-weight: 600;
-}
-.login small {
-  justify-content: center;
-  margin-top: 15px;
-  text-align: center;
-}
 @media (max-width: 360px) {
   main {
     padding-inline: 14px;
@@ -543,10 +494,7 @@ input[type="radio"] {
   background: var(--purple);
   color: white;
 }
-.login section {
-  max-width: 540px;
-  margin: auto;
-}
+
 .shell main {
   width: min(100%, 1200px);
   margin: auto;
@@ -594,20 +542,7 @@ input[type="radio"] {
     flex-direction: row;
     font-size: 15px;
   }
-  .login {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-  }
-  .sky {
-    height: 100dvh;
-    border-radius: 0;
-    align-content: center;
-    gap: 42px;
-  }
-  .sky .brand {
-    width: 220px;
-  }
+
 }
 @media (min-width: 1100px) {
   .shell main {
@@ -617,3 +552,75 @@ input[type="radio"] {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+.login {
+  display: grid;
+  place-items: center;
+  padding: max(24px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+  background:
+    radial-gradient(circle at 12% 12%, #4b248326, transparent 42%),
+    radial-gradient(circle at 85% 80%, #f5a62314, transparent 38%),
+    radial-gradient(circle at 60% 50%, #7c3aed19, transparent 42%),
+    linear-gradient(to top right, #1b0a33, #361a5e, #140626);
+}
+.login canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.login section {
+  position: relative;
+  width: min(100%, 384px);
+  padding: 40px clamp(20px, 7vw, 32px) 36px;
+  background: white;
+  border: 1px solid #f5a62333;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 25px 50px -12px #0004;
+}
+.login section::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(from var(--beam), transparent 90%, #f5a623, #fff0bd, transparent);
+  mask: linear-gradient(white 0 0) content-box exclude, linear-gradient(white 0 0);
+  pointer-events: none;
+}
+@property --beam { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes beam { to { --beam: 360deg; } }
+@keyframes login-in { from { opacity: 0; transform: scale(.95); } }
+@media (prefers-reduced-motion: no-preference) {
+  .login section { animation: login-in .5s ease-out; }
+  .login section::after { animation: beam 8s linear infinite; }
+}
+.login h1 {
+  margin-top: 20px;
+  color: #361a5e;
+  font: 500 30px/1.2 Georgia, serif;
+  letter-spacing: -.75px;
+}
+.login p { margin: 4px 0 20px; font-weight: 500; }
+.login label { display: block; text-align: left; font-size: 13px; font-weight: 500; }
+.login input[readonly], .login select {
+  background: #f9fafb;
+  border: 1px solid #edf0f4;
+  border-radius: 12px;
+  height: 48px;
+  padding: 0 16px;
+  margin: 6px 0 16px;
+  color: #374151;
+}
+.login .primary {
+  min-height: 48px;
+  border-radius: 12px;
+  background: #f5a623;
+  color: #361a5e;
+  font-size: 17px;
+  margin-top: 24px;
+  box-shadow: 0 8px 15px #f9731633;
+}
+.login small { justify-content: center; margin-top: 18px; }
